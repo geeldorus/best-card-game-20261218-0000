@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Ferry — Every Rival Reads Your Last Crossing</title>
+<style>
+  html,body{margin:0;padding:0;background:#1c2b33;height:100%;overflow:hidden}
+  #stage{display:block;margin:0 auto;background:#f3d9ae;width:min(100vw,calc(100vh*16/9));height:auto;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" aria-label="Lantern Ferry card game: commit cards to three lanes, read the rival intent, then reveal"></canvas>
+<p id="status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
